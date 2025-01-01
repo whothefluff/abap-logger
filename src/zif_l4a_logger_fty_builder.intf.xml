@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_INTF" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOINTERF>
+    <CLSNAME>ZIF_L4A_LOGGER_FTY_BUILDER</CLSNAME>
+    <LANGU>E</LANGU>
+    <DESCRIPT>Logger Factory Builder</DESCRIPT>
+    <EXPOSURE>2</EXPOSURE>
+    <STATE>1</STATE>
+    <UNICODE>5</UNICODE>
+   </VSEOINTERF>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CMPNAME>BUILD</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns the factory</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FOR_DEBUG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Sets for creation of a factory a fixed level of detail</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FOR_INFO</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Sets for creation of a factory a fixed level of detail</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FOR_NOTABLE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Sets for creation of a factory a fixed level of detail</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FOR_TRACE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Sets for creation of a factory a fixed level of detail</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FOR_VITAL</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Sets for creation of a factory a fixed level of detail</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>PERSISTENT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Sets for creation of a factory of transient logger</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>TRANSIENT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Sets for creation of a factory of transient logger</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

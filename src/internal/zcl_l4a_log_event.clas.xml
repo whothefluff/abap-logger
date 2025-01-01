@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CLAS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOCLASS>
+    <CLSNAME>ZCL_L4A_LOG_EVENT</CLSNAME>
+    <LANGU>E</LANGU>
+    <DESCRIPT>DO - Logger Event</DESCRIPT>
+    <STATE>1</STATE>
+    <CLSCCINCL>X</CLSCCINCL>
+    <FIXPT>X</FIXPT>
+    <UNICODE>5</UNICODE>
+    <WITH_UNIT_TESTS>X</WITH_UNIT_TESTS>
+   </VSEOCLASS>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CMPNAME>INSTANT</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns the moment this event occurred</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>LEVEL</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns the log level of this event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>LOGGER_HANDLE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns the logger handle of this event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>MESSAGE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns the message of this event</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>SOURCE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns information about where this event occurred</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

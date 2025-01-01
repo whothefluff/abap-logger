@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_INTF" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOINTERF>
+    <CLSNAME>ZIF_L4A_MESSAGE_FTY</CLSNAME>
+    <LANGU>E</LANGU>
+    <DESCRIPT>Logger Message Factory</DESCRIPT>
+    <EXPOSURE>2</EXPOSURE>
+    <STATE>1</STATE>
+    <UNICODE>5</UNICODE>
+   </VSEOINTERF>
+   <DESCRIPTIONS>
+    <SEOCOMPOTX>
+     <CMPNAME>FROM_BAPIRET</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns a new Message from a BAPI return structure</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FROM_BEHV_MSG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns a new Message from a behavior message</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FROM_CHARLIKE</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns a new Message using a free texts</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FROM_MSG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns a new Message from a barebones message</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FROM_SY</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns a new Message from the system structure</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FROM_T100_DYN_MSG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns a new Message from a fully specified message</DESCRIPT>
+    </SEOCOMPOTX>
+    <SEOCOMPOTX>
+     <CMPNAME>FROM_T100_MSG</CMPNAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Returns a new Message from a message</DESCRIPT>
+    </SEOCOMPOTX>
+   </DESCRIPTIONS>
+   <DESCRIPTIONS_SUB>
+    <SEOSUBCOTX>
+     <CMPNAME>FROM_BAPIRET</CMPNAME>
+     <SCONAME>CX_PARAMETER_INVALID</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Thrown when a row has neither a message nor a text</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>FROM_BAPIRET</CMPNAME>
+     <SCONAME>I_FALLBACK_TYPE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Type to use if not found in the structure</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>FROM_BEHV_MSG</CMPNAME>
+     <SCONAME>I_FALLBACK_TYPE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Type to use if not found in the instance</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>FROM_T100_DYN_MSG</CMPNAME>
+     <SCONAME>I_FALLBACK_TYPE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Type to use if not found in the instance</DESCRIPT>
+    </SEOSUBCOTX>
+   </DESCRIPTIONS_SUB>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,99 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.typeName: 'User Configuration'
+annotate entity ZU_L4A_LoggerUserConfig with
+  {
+    @UI: {
+      facet: [ {
+        position: 10,
+        label: 'Id',
+        purpose: #HEADER,
+        targetQualifier: 'IdHeader',
+        type: #FIELDGROUP_REFERENCE
+      }, {
+        position: 20,
+        label: 'Audit',
+        purpose: #HEADER,
+        targetQualifier: 'AuditHeader',
+        type: #FIELDGROUP_REFERENCE
+      }, {
+        position: 10,
+        label: 'Configuration',
+        purpose: #STANDARD,
+        targetQualifier: 'Config',
+        type: #IDENTIFICATION_REFERENCE
+      } ],
+      identification: [ {
+        position: 10,
+        hidden,
+        importance: #HIGH
+      } ]
+    }
+    Up__Id;
+    @UI: {
+      fieldGroup: [ {
+        position: 10,
+        importance: #HIGH,
+        qualifier: 'IdHeader'
+      } ],
+      identification: [ {
+        position: 20,
+        importance: #HIGH,
+        qualifier: 'Id'
+      } ]
+    }
+    UserName;
+    @UI.identification: [ {
+      position: 30,
+      importance: #MEDIUM,
+      qualifier: 'Config'
+    } ]
+    LoggingLevel;
+    @UI: {
+      fieldGroup: [ {
+        position: 10,
+        qualifier: 'AuditHeader'
+      } ],
+      identification: [ {
+        position: 40,
+        importance: #LOW,
+        qualifier: 'Audit'
+      } ]
+    }
+    CreatedBy;
+    @UI: {
+      fieldGroup: [ {
+        position: 20,
+        qualifier: 'AuditHeader'
+      } ],
+      identification: [ {
+        position: 50,
+        importance: #LOW,
+        qualifier: 'Audit'
+      } ]
+    }
+    CreatedAt;
+    @UI: {
+      fieldGroup: [ {
+        position: 30,
+        qualifier: 'AuditHeader'
+      } ],
+      identification: [ {
+        position: 60,
+        importance: #LOW,
+        qualifier: 'Audit'
+      } ]
+    }
+    LastChangedBy;
+    @UI: {
+      fieldGroup: [ {
+        position: 40,
+        qualifier: 'AuditHeader'
+      } ],
+      identification: [ {
+        position: 70,
+        importance: #LOW,
+        qualifier: 'Audit'
+      } ]
+    }
+    LastChangedAt;
+  }

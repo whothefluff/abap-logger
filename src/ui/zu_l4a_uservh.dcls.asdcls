@@ -1,0 +1,7 @@
+@EndUserText.label: 'Access Control for ZU_L4A_UserVH'
+@MappingRole
+define role ZU_L4A_UserVH {
+  grant select on ZU_L4A_UserVH
+    where inheriting conditions from entity I_BusinessUserBasic
+            replacing { root with _toBaseEntity };
+}

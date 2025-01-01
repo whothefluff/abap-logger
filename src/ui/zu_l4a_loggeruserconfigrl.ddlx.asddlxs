@@ -1,0 +1,46 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.typeNamePlural: 'User Overrides'
+annotate entity ZU_L4A_LoggerUserConfig with
+  {
+    @UI.lineItem: [ {
+      position: 10,
+      hidden,
+      importance: #HIGH
+    } ]
+    Up__Id;
+    @UI.lineItem: [ {
+      position: 20,
+      importance: #HIGH
+    } ]
+    UserName;
+    @UI: {
+      lineItem: [ {
+        position: 30,
+        importance: #MEDIUM
+      } ],
+      textArrangement: #TEXT_ONLY
+    }
+    LoggingLevel;
+    @UI.hidden
+    LoggingLevelDescription;
+    @UI.lineItem: [ {
+      position: 40,
+      importance: #LOW
+    } ]
+    CreatedBy;
+    @UI.lineItem: [ {
+      position: 50,
+      importance: #LOW
+    } ]
+    CreatedAt;
+    @UI.lineItem: [ {
+      position: 60,
+      importance: #LOW
+    } ]
+    LastChangedBy;
+    @UI.lineItem: [ {
+      position: 70,
+      importance: #LOW
+    } ]
+    LastChangedAt;
+  }

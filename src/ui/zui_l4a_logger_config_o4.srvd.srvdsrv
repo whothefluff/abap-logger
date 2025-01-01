@@ -1,0 +1,12 @@
+@EndUserText.label: 'Svc. def. for ZU_L4A_LOGGERCONFIG'
+@ObjectModel.leadingEntity.name: 'ZU_L4A_LoggerConfig'
+define service ZUI_L4A_LOGGER_CONFIG_O4 {
+  expose ZU_L4A_LoggerConfig as LoggerConfiguration;
+  expose ZU_L4A_LogLevel as LogLevel;
+  expose ZU_L4A_LogLevelT as LogLevelText;
+  expose ZU_L4A_SpecificityLevel as SpecificityLevel;
+  expose ZU_L4A_SpecificityLevelT as SpecificityLevelText;
+  expose ZU_L4A_LoggerUserConfig as LoggerUserConfiguration;
+  expose I_Language as Language;
+  expose I_LanguageText as LanguageText;
+}

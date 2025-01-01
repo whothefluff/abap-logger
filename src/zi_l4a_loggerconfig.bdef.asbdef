@@ -1,0 +1,37 @@
+interface;
+extensible;
+use draft;
+use side effects;
+
+define behavior for ZI_L4A_LoggerConfig alias LoggerConfiguration
+  use etag {
+
+    use create;
+    use update;
+    use delete;
+
+    use association _UserConfigurations {
+      create;
+      with draft;
+    }
+
+    use action Edit;
+    use action Activate;
+    use action Discard;
+    use action Resume;
+    use action Prepare;
+
+    use function GetFromNaturalId;
+    use function GetActiveLogLevel;
+
+  }
+
+define behavior for ZI_L4A_LoggerUserConfig alias LoggerUserConfiguration
+  use etag {
+
+    use update;
+    use delete;
+
+    use association _Up { with draft; }
+
+  }

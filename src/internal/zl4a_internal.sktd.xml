@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SKTD" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SKTD>
+    <METADATA>
+     <DESCRIPTION>Documentation for ZL4A_INTERNAL</DESCRIPTION>
+     <LANGUAGE>EN</LANGUAGE>
+     <ABAP_LANGU_VERSION>5</ABAP_LANGU_VERSION>
+    </METADATA>
+    <REF_OBJECT>
+     <TYPE>DEVC/K</TYPE>
+     <NAME>ZL4A_INTERNAL</NAME>
+    </REF_OBJECT>
+    <ELEMENTS>
+     <item>
+      <ID>ZL4A_INTERNAL</ID>
+      <REF>
+       <URI>/sap/bc/adt/packages/zl4a_internal</URI>
+       <TYPE>DEVC/K</TYPE>
+       <NAME>ZL4A_INTERNAL</NAME>
+       <DESCRIPTION>Implementation Details</DESCRIPTION>
+      </REF>
+      <TEXT>IyBMb2dnaW5nIEFQSSAtIEludGVybmFsCgpBbnkgb2JqZWN0cyBpbiB0aGlzIHBhY2thZ2UgYXJl
+IG5vdCBtZWFudCB0byBiZSB1c2VkIGFuZCBhcmUgdGhlIGltcGxlbWVudGF0aW9uIGRldGFpbHMg
+b2YgdGhlIEFQSS4gSW4gY2FzZSBhbnkgc3BlY2lmaWMgY2hhbmdlcyBhcmUgbmVlZGVkLCB0aGUg
+cHJvY2VkdXJlIGlzIHRvIGNyZWF0ZSBkaWZmZXJlbnQgaW1wbGVtZW50YXRpb25zIG9mIHRoZSBy
+ZWxlYXNlZCBpbnRlcmZhY2VzIGluIHRoZSBwYXJlbnQgcGFja2FnZS4=</TEXT>
+      <CAN_HAVE_DOCUMENTATION>X</CAN_HAVE_DOCUMENTATION>
+      <LINKS>
+       <item>
+        <HREF>/sap/bc/adt/repository/informationsystem/elementinfo?path=zl4a_internal&amp;type=devc/k</HREF>
+        <REL>http://www.sap.com/adt/relations/elementinfo</REL>
+        <TYPE>application/vnd.sap.adt.elementinfo+xml</TYPE>
+        <TITLE>Show Element Information</TITLE>
+       </item>
+      </LINKS>
+      <SHORTTEXT_OBLIGATION>forbidden</SHORTTEXT_OBLIGATION>
+      <LONGTEXT_OBLIGATION>optional</LONGTEXT_OBLIGATION>
+     </item>
+    </ELEMENTS>
+   </SKTD>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,76 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.typeNamePlural: 'Logger Configurations'
+annotate entity ZU_L4A_LoggerConfig with
+  {
+    @UI.lineItem: [ {
+      position: 10,
+      hidden,
+      importance: #HIGH
+    } ]
+    Id;
+    @UI.lineItem: [ {
+      position: 20,
+      importance: #HIGH
+    } ]
+    Object;
+    @UI.lineItem: [ {
+      position: 30,
+      importance: #HIGH
+    } ]
+    SubObject;
+    @UI.lineItem: [ {
+      position: 40,
+      importance: #HIGH
+    } ]
+    ExternalId;
+    @UI: {
+      lineItem: [ {
+        position: 50,
+        importance: #MEDIUM
+      } ],
+      textArrangement: #TEXT_ONLY
+    }
+    SpecificityLevel;
+    @UI.hidden
+    SpecificityLevelDescription;
+    @UI: {
+      lineItem: [ {
+        position: 60,
+        importance: #MEDIUM
+      } ],
+      textArrangement: #TEXT_ONLY
+    }
+    LoggingLevel;
+    @UI.hidden
+    LoggingLevelDescription;
+    @UI.lineItem: [ {
+      position: 70,
+      importance: #LOW
+    } ]
+    LocalCreatedBy;
+    @UI.lineItem: [ {
+      position: 80,
+      importance: #LOW
+    } ]
+    LocalCreatedAt;
+    @UI.lineItem: [ {
+      position: 90,
+      importance: #LOW
+    } ]
+    LocalLastChangedBy;
+    @UI.lineItem: [ {
+      position: 100,
+      importance: #LOW
+    } ]
+    LocalLastChangedAt;
+    @UI.lineItem: [ {
+      position: 110,
+      hidden,
+      importance: #LOW
+    } ]
+    TotalLastChangedAt;
+    @UI.hidden
+    HideHeaderId;
+    @UI.hidden
+    HideSectionId;
+  }

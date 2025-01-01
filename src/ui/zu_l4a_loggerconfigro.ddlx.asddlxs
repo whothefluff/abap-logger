@@ -1,0 +1,157 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.typeName: 'Logger Configuration'
+annotate entity ZU_L4A_LoggerConfig with
+  {
+    @UI: {
+      facet: [ {
+        position: 10,
+        // hide for new configurations
+        hidden: #( HideHeaderId ),
+        label: 'Natural Id',
+        purpose: #HEADER,
+        targetQualifier: 'NaturalIdHeader',
+        type: #FIELDGROUP_REFERENCE
+      }, {
+        position: 20,
+        label: 'Audit',
+        purpose: #HEADER,
+        targetQualifier: 'AuditHeader',
+        type: #FIELDGROUP_REFERENCE
+      }, {
+        position: 10,
+        // don't allow users to change the natural id in the web app
+        hidden: #( HideSectionId ),
+        label: 'Id',
+        purpose: #STANDARD,
+        targetQualifier: 'NaturalId',
+        type: #IDENTIFICATION_REFERENCE
+      }, {
+        position: 20,
+        label: 'Configuration',
+        purpose: #STANDARD,
+        targetQualifier: 'Config',
+        type: #IDENTIFICATION_REFERENCE
+      }, {
+        position: 30,
+        id: 'UserListFacet',
+        targetElement: '_UserConfigurations',
+        type: #LINEITEM_REFERENCE
+      } ],
+      identification: [ {
+        position: 10,
+        hidden,
+        importance: #HIGH
+      } ]
+    }
+    Id;
+    @UI: {
+      fieldGroup: [ {
+        position: 10,
+        importance: #HIGH,
+        qualifier: 'NaturalIdHeader'
+      } ],
+      identification: [ {
+        position: 20,
+        importance: #HIGH,
+        qualifier: 'NaturalId'
+      } ]
+    }
+    Object;
+    @UI: {
+      fieldGroup: [ {
+        position: 20,
+        qualifier: 'NaturalIdHeader'
+      } ],
+      identification: [ {
+        position: 30,
+        qualifier: 'NaturalId'
+      } ]
+    }
+    SubObject;
+    @UI: {
+      fieldGroup: [ {
+        position: 30,
+        qualifier: 'NaturalIdHeader'
+      } ],
+      identification: [ {
+        position: 40,
+        importance: #HIGH,
+        qualifier: 'NaturalId'
+      } ]
+    }
+    ExternalId;
+    @UI.identification: [ {
+      position: 50,
+      importance: #MEDIUM,
+      qualifier: 'Config'
+    } ]
+    SpecificityLevel;
+    @UI.identification: [ {
+      position: 60,
+      importance: #MEDIUM,
+      qualifier: 'Config'
+    } ]
+    LoggingLevel;
+    @UI: {
+      fieldGroup: [ {
+        position: 10,
+        qualifier: 'AuditHeader'
+      } ],
+      identification: [ {
+        position: 70,
+        importance: #LOW,
+        qualifier: 'Audit'
+      } ]
+    }
+    LocalCreatedBy;
+    @UI: {
+      fieldGroup: [ {
+        position: 20,
+        qualifier: 'AuditHeader'
+      } ],
+      identification: [ {
+        position: 80,
+        importance: #LOW,
+        qualifier: 'Audit'
+      } ]
+    }
+    LocalCreatedAt;
+    @UI: {
+      fieldGroup: [ {
+        position: 30,
+        qualifier: 'AuditHeader'
+      } ],
+      identification: [ {
+        position: 90,
+        importance: #LOW,
+        qualifier: 'Audit'
+      } ]
+    }
+    LocalLastChangedBy;
+    @UI: {
+      fieldGroup: [ {
+        position: 40,
+        qualifier: 'AuditHeader'
+      } ],
+      identification: [ {
+        position: 100,
+        importance: #LOW,
+        qualifier: 'Audit'
+      } ]
+    }
+    LocalLastChangedAt;
+    @UI: {
+      fieldGroup: [ {
+        position: 50,
+        hidden,
+        qualifier: 'AuditHeader'
+      } ],
+      identification: [ {
+        position: 110,
+        hidden,
+        importance: #LOW,
+        qualifier: 'Audit'
+      } ]
+    }
+    TotalLastChangedAt;
+  }

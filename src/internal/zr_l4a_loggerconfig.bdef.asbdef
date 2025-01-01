@@ -1,0 +1,129 @@
+managed implementation in class ZBP_R_L4A_LOGGERCONFIG unique;
+strict( 2 );
+extensible {
+  with determinations on modify;
+  with determinations on save;
+  with validations on save;
+  with additional save;
+}
+with draft;
+
+define behavior for ZR_L4A_LoggerConfig alias LoggerConfiguration
+  persistent table ZL4A_LOGGER_CFG
+  draft table ZL4A_LOGGER_CFGD query ZP_L4A_LoggerConfigD
+  etag master LocalLastChangedAt
+  lock master
+  total etag TotalLastChangedAt
+  authorization master( instance )
+  extensible {
+
+    field( numbering: managed, readonly: update )
+      Id;
+
+    field( mandatory )
+      Object,
+      SubObject,
+      ExternalId,
+      SpecificityLevel,
+      LoggingLevel;
+
+    field( readonly )
+      LocalCreatedAt,
+      LocalCreatedBy,
+      TotalLastChangedAt,
+      LocalLastChangedAt,
+      LocalLastChangedBy;
+
+    create;
+    update;
+    delete;
+
+    association _UserConfigurations {
+      create;
+      with draft;
+    }
+
+    static function GetFromNaturalId
+      parameter ZM_L4A_LoggerNaturalId
+      result selective [0..1] $self;
+
+    static function GetActiveLogLevel
+      parameter ZM_L4A_GetActiveLogLevelP
+      result [1] ZM_L4A_GetActiveLogLevelR;
+
+    draft action Edit;
+    draft action Activate optimized;
+    draft action Discard;
+    draft action Resume;
+    draft determine action Prepare extensible {
+      validation noDuplicates;
+      validation( always ) levelMatchesWildcards;
+    }
+
+    validation noDuplicates on save {
+      create;
+      field
+        Object,
+        SubObject,
+        ExternalId;
+    }
+
+    validation levelMatchesWildcards on save {
+      create;
+      field
+        SpecificityLevel,
+        Object,
+        SubObject,
+        ExternalId;
+    }
+
+    mapping for ZL4A_LOGGER_CFG corresponding extensible {
+      SubObject = sub_object;
+      ExternalId = external_id;
+      SpecificityLevel = specificity_level;
+      LoggingLevel = logging_level;
+      LocalCreatedBy = local_created_by;
+      LocalCreatedAt = local_created_at;
+      LocalLastChangedBy = local_last_changed_by;
+      LocalLastChangedAt = local_last_changed_at;
+      TotalLastChangedAt = total_last_changed_at;
+    }
+
+  }
+
+define behavior for ZR_L4A_LoggerUserConfig alias LoggerUserConfiguration
+  persistent table ZL4A_USER_CFG
+  draft table ZL4A_USER_CFGD query ZP_L4A_LoggerUserConfigD
+  ( lock, authorization, etag )dependent by _Up
+  extensible {
+
+    field( readonly )
+      Up__Id;
+
+    field( mandatory: create, readonly: update )
+      UserName;
+
+    field( mandatory )
+      LoggingLevel;
+
+    field( readonly )
+      CreatedAt,
+      CreatedBy,
+      LastChangedAt,
+      LastChangedBy;
+
+    update;
+    delete;
+
+    association _Up { with draft; }
+
+    mapping for ZL4A_USER_CFG corresponding extensible {
+      UserName = user_name;
+      LoggingLevel = logging_level;
+      CreatedBy = created_by;
+      CreatedAt = created_at;
+      LastChangedBy = last_changed_by;
+      LastChangedAt = last_changed_at;
+    }
+
+  }
